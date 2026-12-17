@@ -1,0 +1,128 @@
+{
+  "nyelvek": [
+    {
+      "id": "1",
+      "programozasiNyelv": "Fortran",
+      "ev": 1957
+    },
+    {
+      "id": "2",
+      "programozasiNyelv": "Lisp",
+      "ev": 1958
+    },
+    {
+      "id": "3",
+      "programozasiNyelv": "ALGOL",
+      "ev": 1958
+    },
+    {
+      "id": "4",
+      "programozasiNyelv": "COBOL",
+      "ev": 1959
+    },
+    {
+      "id": "5",
+      "programozasiNyelv": "BASIC",
+      "ev": 1964
+    },
+    {
+      "id": "6",
+      "programozasiNyelv": "Logo",
+      "ev": 1967
+    },
+    {
+      "id": "7",
+      "programozasiNyelv": "Pascal",
+      "ev": 1970
+    },
+    {
+      "id": "8",
+      "programozasiNyelv": "C",
+      "ev": 1972
+    },
+    {
+      "id": "9",
+      "programozasiNyelv": "SQL",
+      "ev": 1974
+    },
+    {
+      "id": "10",
+      "programozasiNyelv": "Ada",
+      "ev": 1980
+    },
+    {
+      "id": "11",
+      "programozasiNyelv": "Objective-C",
+      "ev": 1984
+    },
+    {
+      "id": "12",
+      "programozasiNyelv": "C++",
+      "ev": 1985
+    },
+    {
+      "id": "13",
+      "programozasiNyelv": "Perl",
+      "ev": 1987
+    },
+    {
+      "id": "14",
+      "programozasiNyelv": "Python",
+      "ev": 1991
+    },
+    {
+      "id": "15",
+      "programozasiNyelv": "Visual Basic",
+      "ev": 1991
+    },
+    {
+      "id": "16",
+      "programozasiNyelv": "Java",
+      "ev": 1995
+    },
+    {
+      "id": "17",
+      "programozasiNyelv": "JavaScript",
+      "ev": 1995
+    },
+    {
+      "id": "18",
+      "programozasiNyelv": "PHP",
+      "ev": 1995
+    },
+    {
+      "id": "19",
+      "programozasiNyelv": "C#",
+      "ev": 2000
+    },
+    {
+      "id": "20",
+      "programozasiNyelv": "Go",
+      "ev": 2009
+    },
+    {
+      "id": "21",
+      "programozasiNyelv": "Rust",
+      "ev": 2010
+    },
+    {
+      "programozasinyelv": "",
+      "ev": "213213",
+      "id": "-lbrbscU1NI"
+    },
+    {
+      "ev": "",
+      "id": "QM4oMcVGElQ"
+    },
+    {
+      "ev": "123213",
+      "id": "BHpuXEGF5rQ"
+    },
+    {
+      "programozasinyelv": "asdsad",
+      "ev": "123213",
+      "id": "uRIPYNzNb7A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
